@@ -4,13 +4,12 @@ A full-stack web platform for local community governance in Addis Ababa. Residen
 
 **Live demo:** [https://yegara-vercel-frontend-7tko.vercel.app](https://yegara-vercel-frontend-7tko.vercel.app)
 
-## Group Members
+## Dode  By
 
 | Name | Student ID |
 |------|------------|
 | Sofiya Yasin | UGR/7314/15 |
-| Yasmin Anwar | UGR/7449/15 |
-| Rumeysa Abdellah | UGR/6877/15 |
+
 
 ## Features
 
