@@ -4,13 +4,6 @@ A full-stack web platform for local community governance in Addis Ababa. Residen
 
 **Live demo:** [https://yegara-vercel-frontend-7tko.vercel.app](https://yegara-vercel-frontend-7tko.vercel.app)
 
-## Dode  By
-
-| Name | Student ID |
-|------|------------|
-| Sofiya Yasin | UGR/7314/15 |
-
-
 ## Features
 
 - **Role-based access** — Resident, Officer, Woreda Admin, Sub-City Admin
